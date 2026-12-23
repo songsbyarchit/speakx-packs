@@ -15,6 +15,14 @@
       "unpackedBytes": 16992718,
       "sha256": "f880b31fbe18cfa07ba4a644305d805693f101c5bf837c8989e680b84065942a",
       "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/pa-v1/pa-f880b31fbe18.zip"
+    },
+    {
+      "code": "es",
+      "file": "es-6c922cde7a9b.zip",
+      "bytes": 17954561,
+      "unpackedBytes": 17989991,
+      "sha256": "6c922cde7a9b1e61811937c08f8ad0eba97891ff802c5eb993edf1f708f1ce04",
+      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/es-v1/es-6c922cde7a9b.zip"
     }
   ]
 }
