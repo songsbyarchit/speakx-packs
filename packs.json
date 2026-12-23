@@ -1,44 +1,10 @@
 {
   "packs": [
-    {
-      "code": "fr",
-      "file": "fr-bd2459053ac7.zip",
-      "bytes": 17222763,
-      "unpackedBytes": 17259632,
-      "sha256": "bd2459053ac708ce22aebc077a83bd702c221c4b8b92a6726ccfc7f1f42d9390",
-      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/fr-v1/fr-bd2459053ac7.zip"
-    },
-    {
-      "code": "pa",
-      "file": "pa-f880b31fbe18.zip",
-      "bytes": 16937350,
-      "unpackedBytes": 16992718,
-      "sha256": "f880b31fbe18cfa07ba4a644305d805693f101c5bf837c8989e680b84065942a",
-      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/pa-v1/pa-f880b31fbe18.zip"
-    },
-    {
-      "code": "es",
-      "file": "es-6c922cde7a9b.zip",
-      "bytes": 17954561,
-      "unpackedBytes": 17989991,
-      "sha256": "6c922cde7a9b1e61811937c08f8ad0eba97891ff802c5eb993edf1f708f1ce04",
-      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/es-v1/es-6c922cde7a9b.zip"
-    },
-    {
-      "code": "de",
-      "file": "de-97e9c59563af.zip",
-      "bytes": 20032078,
-      "unpackedBytes": 20066928,
-      "sha256": "97e9c59563afd96bfc8e367cbc8afae6a2d30c60b67c2b06960781f68ea68ec6",
-      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/de-v1/de-97e9c59563af.zip"
-    },
-    {
-      "code": "ru",
-      "file": "ru-2e324af92d68.zip",
-      "bytes": 19163975,
-      "unpackedBytes": 19215133,
-      "sha256": "2e324af92d6850148b109f59353cbb22d85fbebd30a914690164f2f1424f0938",
-      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/ru-v1/ru-2e324af92d68.zip"
-    }
+    {"code": "fr", "file": "fr-bd2459053ac7.zip", "bytes": 17222763, "unpackedBytes": 17259632, "sha256": "bd2459053ac708ce22aebc077a83bd702c221c4b8b92a6726ccfc7f1f42d9390", "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/fr-v1/fr-bd2459053ac7.zip"},
+    {"code": "pa", "file": "pa-f880b31fbe18.zip", "bytes": 16937350, "unpackedBytes": 16992718, "sha256": "f880b31fbe18cfa07ba4a644305d805693f101c5bf837c8989e680b84065942a", "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/pa-v1/pa-f880b31fbe18.zip"},
+    {"code": "es", "file": "es-6c922cde7a9b.zip", "bytes": 17954561, "unpackedBytes": 17989991, "sha256": "6c922cde7a9b1e61811937c08f8ad0eba97891ff802c5eb993edf1f708f1ce04", "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/es-v1/es-6c922cde7a9b.zip"},
+    {"code": "de", "file": "de-97e9c59563af.zip", "bytes": 20032078, "unpackedBytes": 20066928, "sha256": "97e9c59563afd96bfc8e367cbc8afae6a2d30c60b67c2b06960781f68ea68ec6", "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/de-v1/de-97e9c59563af.zip"},
+    {"code": "ru", "file": "ru-2e324af92d68.zip", "bytes": 19163975, "unpackedBytes": 19215133, "sha256": "2e324af92d6850148b109f59353cbb22d85fbebd30a914690164f2f1424f0938", "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/ru-v1/ru-2e324af92d68.zip"},
+    {"code": "zh", "file": "zh-63812bc54b39.zip", "bytes": 17418304, "unpackedBytes": 17468777, "sha256": "63812bc54b39c19ae8ca4f3b6855cb666fd4c56653f1b8c7c75119de18912319", "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/zh-v1/zh-63812bc54b39.zip"}
   ]
 }
