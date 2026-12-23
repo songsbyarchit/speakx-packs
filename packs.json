@@ -1,3 +1,20 @@
 {
-  "packs": []
+  "packs": [
+    {
+      "code": "fr",
+      "file": "fr-bd2459053ac7.zip",
+      "bytes": 17222763,
+      "unpackedBytes": 17259632,
+      "sha256": "bd2459053ac708ce22aebc077a83bd702c221c4b8b92a6726ccfc7f1f42d9390",
+      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/fr-v1/fr-bd2459053ac7.zip"
+    },
+    {
+      "code": "pa",
+      "file": "pa-f880b31fbe18.zip",
+      "bytes": 16937350,
+      "unpackedBytes": 16992718,
+      "sha256": "f880b31fbe18cfa07ba4a644305d805693f101c5bf837c8989e680b84065942a",
+      "url": "https://github.com/songsbyarchit/speakx-packs/releases/download/pa-v1/pa-f880b31fbe18.zip"
+    }
+  ]
 }
